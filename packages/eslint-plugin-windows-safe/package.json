@@ -1,0 +1,53 @@
+{
+  "name": "eslint-plugin-windows-safe",
+  "version": "0.1.0",
+  "description": "ESLint rules for Node.js code that crashes on Windows: dynamic import() of filesystem paths, and spawn of npm/npx .cmd shims.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "eslint": ">=9"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "author": "Md. Jehadur Rahman Emran (https://jehadurre.me)",
+  "license": "MIT",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "windows",
+    "win32",
+    "esm",
+    "pathToFileURL",
+    "spawn",
+    "npx",
+    "ERR_UNSUPPORTED_ESM_URL_SCHEME"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JehadurRE/eslint-plugin-windows-safe.git",
+    "directory": "packages/eslint-plugin-windows-safe"
+  },
+  "homepage": "https://github.com/JehadurRE/eslint-plugin-windows-safe#readme",
+  "bugs": {
+    "url": "https://github.com/JehadurRE/eslint-plugin-windows-safe/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

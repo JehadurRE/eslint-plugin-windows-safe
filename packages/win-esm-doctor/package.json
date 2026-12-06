@@ -1,0 +1,56 @@
+{
+  "name": "win-esm-doctor",
+  "version": "0.1.0",
+  "description": "Scan a Node project or an installed package for code that crashes on Windows (ESM file URLs and npm/npx spawn).",
+  "type": "module",
+  "bin": {
+    "win-esm-doctor": "./dist/cli.js"
+  },
+  "main": "./dist/cli.js",
+  "types": "./dist/cli.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/cli.d.ts",
+      "default": "./dist/cli.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@typescript-eslint/parser": "^8.46.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-windows-safe": "0.1.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "author": "Md. Jehadur Rahman Emran (https://jehadurre.me)",
+  "license": "MIT",
+  "keywords": [
+    "windows",
+    "win32",
+    "esm",
+    "doctor",
+    "cli",
+    "npx",
+    "pathToFileURL",
+    "eslint"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JehadurRE/eslint-plugin-windows-safe.git",
+    "directory": "packages/win-esm-doctor"
+  },
+  "homepage": "https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/win-esm-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/JehadurRE/eslint-plugin-windows-safe/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
