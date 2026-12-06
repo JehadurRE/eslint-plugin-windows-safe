@@ -22,5 +22,13 @@
     "typescript-eslint": "^8.46.0"
   },
   "author": "Md. Jehadur Rahman Emran (https://jehadurre.me)",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JehadurRE/eslint-plugin-windows-safe.git"
+  },
+  "homepage": "https://github.com/JehadurRE/eslint-plugin-windows-safe#readme",
+  "bugs": {
+    "url": "https://github.com/JehadurRE/eslint-plugin-windows-safe/issues"
+  }
 }

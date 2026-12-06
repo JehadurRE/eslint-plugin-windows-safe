@@ -66,4 +66,4 @@ A clean scan is not a Windows test run. It means these patterns were not found.
 
 ## License
 
-[MIT](LICENSE) © Md. Jehadur Rahman Emran
+[MIT](https://github.com/JehadurRE/eslint-plugin-windows-safe/blob/main/LICENSE) © Md. Jehadur Rahman Emran

@@ -43,7 +43,7 @@
     "url": "git+https://github.com/JehadurRE/eslint-plugin-windows-safe.git",
     "directory": "packages/eslint-plugin-windows-safe"
   },
-  "homepage": "https://github.com/JehadurRE/eslint-plugin-windows-safe#readme",
+  "homepage": "https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/eslint-plugin-windows-safe#readme",
   "bugs": {
     "url": "https://github.com/JehadurRE/eslint-plugin-windows-safe/issues"
   },

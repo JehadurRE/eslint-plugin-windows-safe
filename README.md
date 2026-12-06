@@ -1,5 +1,7 @@
 # eslint-plugin-windows-safe
 
+Public home: [github.com/JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe).
+
 ESLint rules, and a small doctor CLI, for Node.js code that works on macOS and Linux and crashes on Windows.
 
 Two failures show up again and again in MCP servers, CLIs, and Nuxt or Vite plugins:
@@ -24,8 +26,8 @@ Related, and not a replacement for this plugin: SvelteKit keeps an internal lint
 
 | Package | What it is |
 | --- | --- |
-| [`eslint-plugin-windows-safe`](packages/eslint-plugin-windows-safe) | Flat-config ESLint plugin. Peer dependency `eslint` `>=9`. No runtime dependencies. |
-| [`win-esm-doctor`](packages/win-esm-doctor) | CLI. Scans a directory or an installed package and prints `file:line:column`. Exits non-zero when it finds a problem. |
+| [`eslint-plugin-windows-safe`](https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/eslint-plugin-windows-safe) | Flat-config ESLint plugin. Peer dependency `eslint` `>=9`. No runtime dependencies. |
+| [`win-esm-doctor`](https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/win-esm-doctor) | CLI. Scans a directory or an installed package and prints `file:line:column`. Exits non-zero when it finds a problem. |
 
 Both are MIT, © Md. Jehadur Rahman Emran.
 
@@ -49,11 +51,11 @@ export default [
 
 | Rule | Catches | Skips |
 | --- | --- | --- |
-| [`windows-safe/no-path-dynamic-import`](packages/eslint-plugin-windows-safe/docs/rules/no-path-dynamic-import.md) | `import()` of a filesystem path from `path.join` / `resolve` / `dirname`, `__dirname`, `import.meta.dirname`, `import.meta.filename`, `process.cwd()`, `fileURLToPath`, a drive letter, or a UNC path, unless it is already `pathToFileURL(...).href` (or the `URL` object). Absolute paths are autofixed. | Bare specifiers, `./` and `../` specifiers, leading-`/` paths, `file:` / `node:` / `data:` URLs, and values the rule cannot see. |
-| [`windows-safe/no-bare-cmd-spawn`](packages/eslint-plugin-windows-safe/docs/rules/no-bare-cmd-spawn.md) | `spawn` / `spawnSync` / `execFile` / `execFileSync` of `npm`, `npx`, `pnpm`, `pnpx`, `yarn`, `yarnpkg`, `corepack`, a `*.cmd` / `*.bat` path, or anything under `node_modules/.bin`, with no `shell` and not via `cross-spawn`. Suggests `{ shell: true }`. Does not autofix. | `exec` / `execSync` (they already use a shell), `fork`, `node` / `git` / other real executables, and `cross-spawn`. |
-| [`windows-safe/no-posix-path-concat`](packages/eslint-plugin-windows-safe/docs/rules/no-posix-path-concat.md) | `__dirname + "/" + file`, `` `${process.cwd()}/pkg/${name}` ``, and the same shape with backslashes. Simple cases autofix to `path.join`. | URL strings (`https://...`), relative import prefixes (`"./" + file`), and concatenation that does not touch a known path root. |
+| [`windows-safe/no-path-dynamic-import`](https://github.com/JehadurRE/eslint-plugin-windows-safe/blob/main/packages/eslint-plugin-windows-safe/docs/rules/no-path-dynamic-import.md) | `import()` of a filesystem path from `path.join` / `resolve` / `dirname`, `__dirname`, `import.meta.dirname`, `import.meta.filename`, `process.cwd()`, `fileURLToPath`, a drive letter, or a UNC path, unless it is already `pathToFileURL(...).href` (or the `URL` object). Absolute paths are autofixed. | Bare specifiers, `./` and `../` specifiers, leading-`/` paths, `file:` / `node:` / `data:` URLs, and values the rule cannot see. |
+| [`windows-safe/no-bare-cmd-spawn`](https://github.com/JehadurRE/eslint-plugin-windows-safe/blob/main/packages/eslint-plugin-windows-safe/docs/rules/no-bare-cmd-spawn.md) | `spawn` / `spawnSync` / `execFile` / `execFileSync` of `npm`, `npx`, `pnpm`, `pnpx`, `yarn`, `yarnpkg`, `corepack`, a `*.cmd` / `*.bat` path, or anything under `node_modules/.bin`, with no `shell` and not via `cross-spawn`. Suggests `{ shell: true }`. Does not autofix. | `exec` / `execSync` (they already use a shell), `fork`, `node` / `git` / other real executables, and `cross-spawn`. |
+| [`windows-safe/no-posix-path-concat`](https://github.com/JehadurRE/eslint-plugin-windows-safe/blob/main/packages/eslint-plugin-windows-safe/docs/rules/no-posix-path-concat.md) | `__dirname + "/" + file`, `` `${process.cwd()}/pkg/${name}` ``, and the same shape with backslashes. Simple cases autofix to `path.join`. | URL strings (`https://...`), relative import prefixes (`"./" + file`), and concatenation that does not touch a known path root. |
 
-Per-rule detail, including the limits, is in [`packages/eslint-plugin-windows-safe/docs/rules/`](packages/eslint-plugin-windows-safe/docs/rules).
+Per-rule detail, including the limits, is in [`packages/eslint-plugin-windows-safe/docs/rules/`](https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/eslint-plugin-windows-safe/docs/rules).
 
 Turn one rule off, or extend the shim list:
 
@@ -121,4 +123,4 @@ A separate CI job, `windows crash and fix proof`, runs the same script on `windo
 
 ## License
 
-[MIT](LICENSE) © Md. Jehadur Rahman Emran
+[MIT](https://github.com/JehadurRE/eslint-plugin-windows-safe/blob/main/LICENSE) © Md. Jehadur Rahman Emran
