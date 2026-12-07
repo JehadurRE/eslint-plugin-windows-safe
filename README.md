@@ -1,5 +1,8 @@
 # eslint-plugin-windows-safe
 
+[![eslint-plugin-windows-safe](https://img.shields.io/npm/v/eslint-plugin-windows-safe?label=eslint-plugin-windows-safe)](https://www.npmjs.com/package/eslint-plugin-windows-safe)
+[![win-esm-doctor](https://img.shields.io/npm/v/win-esm-doctor?label=win-esm-doctor)](https://www.npmjs.com/package/win-esm-doctor)
+
 Public home: [github.com/JehadurRE/eslint-plugin-windows-safe](https://github.com/JehadurRE/eslint-plugin-windows-safe).
 
 ESLint rules, and a small doctor CLI, for Node.js code that works on macOS and Linux and crashes on Windows.
@@ -20,7 +23,14 @@ Real reports of the same two bugs:
 
 Related, and not a replacement for this plugin: SvelteKit keeps an internal lint for the `import()` half ([sveltejs/kit#16620](https://github.com/sveltejs/kit/issues/16620)). `@crossplatformai/eslint-config` has an opt-in host-portability preset for its own apps. Neither is a standalone plugin you can add to an arbitrary Node project, and neither covers the `.cmd` spawn failure.
 
-**Not published to npm yet.** Names were free on the registry when this was written (`eslint-plugin-windows-safe`, `win-esm-doctor`). Publishing stays with the maintainer.
+Install from npm:
+
+```bash
+npm i -D eslint-plugin-windows-safe
+npx win-esm-doctor <path>
+```
+
+`<path>` is a file or a directory. Omit it to scan the current directory, or pass the name of a package installed under `node_modules`. `--format unix|json` and `--quiet` are optional.
 
 ## Packages
 
