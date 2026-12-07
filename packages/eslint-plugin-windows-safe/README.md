@@ -1,5 +1,7 @@
 # eslint-plugin-windows-safe
 
+[![npm](https://img.shields.io/npm/v/eslint-plugin-windows-safe)](https://www.npmjs.com/package/eslint-plugin-windows-safe)
+
 ESLint rules for Node.js code that works on macOS and Linux and crashes on Windows.
 
 - `import(absolutePath)` throws `ERR_UNSUPPORTED_ESM_URL_SCHEME` (`Received protocol 'c:'`). Use `pathToFileURL(absolutePath).href`.
@@ -10,8 +12,6 @@ Reports of the same bugs: [nuxt/scripts#991](https://github.com/nuxt/scripts/iss
 `eslint-plugin-n` does not ship a rule for either. This plugin does. It needs ESLint 9 or newer (flat config) and has no runtime dependencies.
 
 To scan a dependency you do not build, use [`win-esm-doctor`](https://github.com/JehadurRE/eslint-plugin-windows-safe/tree/main/packages/win-esm-doctor) from the same repository.
-
-**Not published to npm yet.** The maintainer publishes after review.
 
 ## Install
 
